@@ -23,6 +23,13 @@ cd ssh-bruteforce-detector
 ```bash
 python detector.py
 ```
+### Uso em Servidores Linux Reais
+Para monitorar ataques reais em um servidor Ubuntu ou Debian, altere a variável `LOG_FILE` no início do arquivo `detector.py`:
+
+```python
+LOG_FILE = "/var/log/auth.log"
+```
+
 ## 🖥️ Demonstração em Execução
 <img width="736" height="682" alt="image" src="https://github.com/user-attachments/assets/9c6e2d18-4551-40ae-80d7-9084c1378d24" />
 
