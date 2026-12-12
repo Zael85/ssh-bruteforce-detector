@@ -1,0 +1,36 @@
+[
+    {
+        "alert_type": "SSH_BRUTE_FORCE",
+        "severity": "HIGH",
+        "detected_at": "2026-12-12T14:08:21.403171",
+        "attacker_ip": "45.33.32.156",
+        "origin_country": "United States",
+        "isp": "Akamai Technologies, Inc.",
+        "failed_attempts_count": 5,
+        "targeted_users": [
+            "root",
+            "deploy"
+        ],
+        "first_seen": "Dec 12 08:18:10",
+        "last_seen": "Dec 12 08:18:21",
+        "mitigation_command": "sudo ufw deny from 45.33.32.156 to any port 22"
+    },
+    {
+        "alert_type": "SSH_BRUTE_FORCE",
+        "severity": "HIGH",
+        "detected_at": "2026-12-12T14:08:21.419125",
+        "attacker_ip": "185.220.101.4",
+        "origin_country": "Germany",
+        "isp": "Stiftung Erneuerbare Freiheit",
+        "failed_attempts_count": 6,
+        "targeted_users": [
+            "root",
+            "postgres",
+            "admin",
+            "ubuntu"
+        ],
+        "first_seen": "Dec 12 08:30:01",
+        "last_seen": "Dec 12 08:30:10",
+        "mitigation_command": "sudo ufw deny from 185.220.101.4 to any port 22"
+    }
+]
