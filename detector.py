@@ -12,7 +12,7 @@ MAX_FAILED_ATTEMPTS = 5  # Limite de tentativas antes de considerar ataque
 def get_ip_geolocation(ip):
     """Consulta API gratuita para enriquecer o alerta com país e provedor do atacante."""
     try:
-        url = f"http://ip-api.com{ip}?fields=status,country,isp"
+       url = f"http://ip-api.com/json/{ip}?fields=status,country,isp"
         req = urllib.request.urlopen(url, timeout=3)
         data = json.loads(req.read().decode("utf-8"))
         if data.get("status") == "success":
